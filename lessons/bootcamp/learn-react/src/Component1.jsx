@@ -1,9 +1,13 @@
-function Component1() {
-    return(
-        <div>
-            <h2>greeting students!!!!</h2>
-        </div>
-    );
+function UserDetails(){
+    const student = {
+    name : "arun",
+    age : 20,
+    course : "bca"
+    };
+    const {name, age, course } = student;
+    console.log(name)
+    console.log(age)
+    console.log(course)
 }
 
-export default Component1;
+export default UserDetails;

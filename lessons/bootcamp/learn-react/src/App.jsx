@@ -1,18 +1,15 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import Component1 from './component1'
+import UserDetails from './Component1'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
       <section id="center">
         <h1>Welcome to learning react!</h1>
-        <Component1 />
+        <UserDetails />
       </section>
 
       <div className="ticks"></div>
