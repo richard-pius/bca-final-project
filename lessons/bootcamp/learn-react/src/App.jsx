@@ -2,6 +2,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import UserDetails from './Component1'
+import Product from './Product'
 
 function App() {
 
@@ -10,6 +11,7 @@ function App() {
       <section id="center">
         <h1>Welcome to learning react!</h1>
         <UserDetails />
+        <Product name = "earbuds" price = {75} />
       </section>
 
       <div className="ticks"></div>
