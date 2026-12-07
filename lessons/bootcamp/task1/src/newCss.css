@@ -1,0 +1,16 @@
+#test {
+    text-align: left;
+    padding: 10px;
+    border: 10;
+    border-color: red;
+    background-color: white;
+}
+
+#heading {
+    text-align: center;
+    color: black;
+}
+
+#submitButton {
+    align-items: center;
+}
