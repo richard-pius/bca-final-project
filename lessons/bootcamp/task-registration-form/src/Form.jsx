@@ -1,6 +1,8 @@
 import './FormStyle.css'
+import { useState } from 'react';
 
 function form(){
+    const [username, setUsername, ] = useState("");
     return(
         <>
         <form id="form">
@@ -13,11 +15,9 @@ function form(){
             </div>
             <div>
                 <h4>First Name:</h4>
-                <input type="text" />
             </div>
             <div>
                 <h4>Last Name:</h4>
-                <input type="text" />
             </div>
             <div>
                 <h4>Mail Address 1:</h4>
@@ -39,7 +39,10 @@ function form(){
             </div>
             <div>
                 <label for="zip">Zip Code:</label>
-                <input type="text" id="zip" />
+                <input type="text" id="zip" htmlFor="name" value={username} onChange={(e) => setUsername(e.target.value)} />
+            </div>
+            <div>
+                <label> ZipCode: {username} </label>
             </div>
             <div>
                 <label for="photo">Uploat Photo:</label>
