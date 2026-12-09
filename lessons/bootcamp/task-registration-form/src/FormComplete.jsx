@@ -12,7 +12,6 @@ function FormComplete() {
     </nav>
     <br />
     <Form/>
-    <input type="submit" />
     </>
     );
 }

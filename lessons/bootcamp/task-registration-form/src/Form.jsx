@@ -70,6 +70,10 @@ function form(){
             <div>
                 <label for="add_info">Additional Information:</label>
                 <textarea id="add_info"></textarea>
+                <br/>
+            </div>
+            <div>
+                <input type='submit' />
             </div>
             </form>
         </>
