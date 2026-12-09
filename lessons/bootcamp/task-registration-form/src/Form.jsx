@@ -1,4 +1,4 @@
-import './FormStyle'
+import './FormStyle.css'
 
 function form(){
     return(
