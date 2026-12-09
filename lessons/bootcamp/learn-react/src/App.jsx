@@ -1,6 +1,7 @@
 import './App.css'
 import Product from './Product.jsx'
 import Counter from './Counter.jsx'
+import One from './Effects.jsx'
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
       <section>
         <Product />
       </section>
+      <One />
     </>
   )
 }
