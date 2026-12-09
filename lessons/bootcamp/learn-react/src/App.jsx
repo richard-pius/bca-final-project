@@ -1,6 +1,5 @@
 import './App.css'
-import UserDetails from './Component1'
-import Product from './Product'
+import Product from './Product.jsx'
 import Counter from './Counter.jsx'
 
 function App() {
@@ -9,11 +8,12 @@ function App() {
     <>
       <section id="center">
         <h1>Welcome to learning react!</h1>
-        <UserDetails />
-        <Product name = "earbuds" price = {75} />
       </section>
       <section>
         <Counter />
+      </section>
+      <section>
+        <Product />
       </section>
     </>
   )
