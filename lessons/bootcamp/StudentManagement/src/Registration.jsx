@@ -1,25 +1,6 @@
-import { useState } from 'react';
-import Dropdown from './DropdownList';
+import Parentdrop from './Parentdrop';
 
 function Registration() {
-    const departments = [
-  'Computer Science',
-  'Electronics & Communication',
-  'Mechanical Engineering',
-  'Commerce',
-];
-
-const courses = [
-  'BCA',
-  'MBA',
-  'BBA',
-  'B.Com',
-  'MCA',
-];
-
-  const [department, setDepartment] = useState('');
-  const [course, setCourse] = useState('');
-
 
     return (
         <>
@@ -29,22 +10,7 @@ const courses = [
                 <input type="text" id="name"></input>
             </div>
             <div>
-               <Dropdown
-                label="Department"
-                options={departments}
-                value={department}
-                onChange={setDepartment}
-                placeholder="Select Department"
-                />
-            </div>
-            <div>
-                <Dropdown
-                label="Course"
-                options={courses}
-                value={course}
-                onChange={setCourse}
-                placeholder="Select Course"
-                />
+               <Parentdrop />
             </div>
             <div>
                 <label for="email">Email: </label>
