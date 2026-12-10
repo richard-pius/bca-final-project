@@ -1,18 +1,27 @@
 import './App.css'
+import {BrowserRouter, Routes, Route} from 'react-router-dom'
 import Header from './Header'
 import Index from './Index'
-import Registration from './Registration'
+import About from './About'
+import Products from './Products'
 import Footer from './Footer'
+import Form from './Form'
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min";
 
 function App() {
   return (
     <>
-    <Header />
-    <form style={{display: 'flex',flexDirection: 'column',alignItems: 'center',gap: '1rem',}}>
-      <Index />
-      <Registration />
+    <BrowserRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Index />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/Products" element={<Products />} />
+        <Route path='/form' element={<Form />} />
+      </Routes>
       <Footer />
-    </form>
+   </BrowserRouter>
     </>
   )
 }

@@ -1,13 +1,23 @@
+
+
 function Header() {
     return (
         <>
-        <nav>
-            <ul>
-                <li><a>Home</a></li>
-                <li><a>Registration</a></li>
-                <li><a>About</a></li>
-            </ul>
-        </nav>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Learning React</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="/about">About</a>
+        <a class="nav-link" href="/form">Form</a>
+        <a class="nav-link" href="/products">products</a>
+      </div>
+    </div>
+  </div>
+</nav>
         </>
     );
 }
