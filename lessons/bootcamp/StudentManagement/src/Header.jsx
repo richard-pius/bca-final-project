@@ -46,7 +46,7 @@ function Header() {
                             </div>
                         </li>
                         <li className="nav-item">
-                            <a className="nav-link" href="products.html">
+                            <a className="nav-link" href="products">
                                 <i className="fas fa-shopping-cart"></i>
                                 Products
                             </a>
