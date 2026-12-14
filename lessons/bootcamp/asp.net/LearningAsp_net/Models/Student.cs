@@ -1,8 +1,13 @@
-﻿using System;
+﻿using System.ComponentModel.DataAnnotations;
 
-public class Class1
+namespace LearningAsp_net.Models
 {
-	public Class1()
+	public class Student
 	{
-	}
+        [Key]
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Email { get; set; }
+        public int Age { get; set; }
+    }
 }
