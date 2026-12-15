@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using LearningAsp_net.Models;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
 namespace LearningAsp_net.Controllers
@@ -21,6 +22,13 @@ namespace LearningAsp_net.Controllers
                 .ToListAsync();
 
             return Ok(students);
+        }
+
+        public IActionResult AddStudent(Student student)
+        {
+            _context.Students.Add(student);
+            _context.SaveChanges();
+            return Ok("Student added successfully");
         }
     }
 }

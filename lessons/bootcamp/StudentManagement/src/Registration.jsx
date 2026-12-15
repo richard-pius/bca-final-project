@@ -1,10 +1,12 @@
+import { useState } from 'react';
 import Parentdrop from './Parentdrop';
 
 function Registration() {
+    const [addStudent, setAddStudent] = useState({Name: "", Email:"", Age: ""})
 
     return (
         <>
-        <form>
+        <form post="http://localhost:7224/api/students">
             <div>
                 <label for="name">Name: </label>
                 <input type="text" id="name"></input>
@@ -17,19 +19,8 @@ function Registration() {
                 <input id="email" type='email'></input>
             </div>
             <div>
-                <label for="phoneNo">Phone Number: </label>
-                <input id="phoneNo" type='text'></input>
-            </div>
-            <div>
-                <label>
-                    <input type="radio" name="gender" value="Male" /> Male
-                </label>
-                <label>
-                    <input type="radio" name="gender" value="Female" /> Female
-                </label>
-            </div>
-            <div>
-                <input type='submit'></input>
+                <label for="phoneno">Phone No: </label>
+                <input id='phoneno' type='text' />
             </div>
         </form>
         </>
