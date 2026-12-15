@@ -13,6 +13,30 @@
     }
   ],
   "paths": {
+    "/api/Department": {
+      "get": {
+        "tags": [
+          "Department"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Student": {
+      "get": {
+        "tags": [
+          "Student"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/WeatherForecast": {
       "get": {
         "tags": [
@@ -89,6 +113,12 @@
     }
   },
   "tags": [
+    {
+      "name": "Department"
+    },
+    {
+      "name": "Student"
+    },
     {
       "name": "WeatherForecast"
     }

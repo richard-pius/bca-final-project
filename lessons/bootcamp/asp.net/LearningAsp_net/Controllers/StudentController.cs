@@ -1,8 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace LearningAsp_net.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api/[Controller]")]
     [ApiController]
 
     public class StudentController : Controller
@@ -11,6 +12,15 @@ namespace LearningAsp_net.Controllers
         public StudentController(AppDbContext context)
         {
             _context = context;
+        }
+        [HttpGet]
+        public async Task<IActionResult> GetStudents()
+        {
+            var students = await _context.Students
+                .OrderBy(s => s.Name)
+                .ToListAsync();
+
+            return Ok(students);
         }
     }
 }
