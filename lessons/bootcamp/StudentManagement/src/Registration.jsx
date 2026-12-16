@@ -1,8 +1,23 @@
 import { useState } from 'react';
 import Dropdown from './DropdownList';
+import { addstudent } from '../service/allAPI';
 
 const depts = ['CS', 'IT', 'MECH', 'CIVIL', 'EEE', 'ECE'];
 const courses = ['B.Tech', 'M.Tech', 'MBA', 'MCA', 'BBA', 'BCA'];
+
+const handlesubmit = async(e) => {
+    e.preventDefault()
+    const {Name, Email, Age } = addStudent
+    const result = await addstudent(addStudent)
+
+    if(result.status >= 200 && result.status <= 300) {
+        alert('insert successfully')
+    }
+    else {
+        alert("failed to add")
+    }
+    setAddStudent({Name: "", Email: "", Age: ""})
+}
 
 function Registration() {
     const [addStudent, setAddStudent] = useState({

@@ -5,6 +5,7 @@ using Microsoft.EntityFrameworkCore;
 namespace LearningAsp_net.Controllers
 {
     [Route("api/[controller]")]
+    [ApiController]
     public class StudentController : ControllerBase
     {
         private readonly AppDbContext _context;
