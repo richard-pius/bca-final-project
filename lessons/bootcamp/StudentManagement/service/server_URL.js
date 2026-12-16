@@ -1,0 +1,1 @@
+export const server_URL = "httlps://localhost:7224"

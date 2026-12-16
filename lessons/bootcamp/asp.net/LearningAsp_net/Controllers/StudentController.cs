@@ -4,16 +4,16 @@ using Microsoft.EntityFrameworkCore;
 
 namespace LearningAsp_net.Controllers
 {
-    [Route("api/[Controller]")]
-    [ApiController]
-
-    public class StudentController : Controller
+    [Route("api/[controller]")]
+    public class StudentController : ControllerBase
     {
         private readonly AppDbContext _context;
+
         public StudentController(AppDbContext context)
         {
             _context = context;
         }
+
         [HttpGet]
         public async Task<IActionResult> GetStudents()
         {
@@ -24,11 +24,18 @@ namespace LearningAsp_net.Controllers
             return Ok(students);
         }
 
-        public IActionResult AddStudent(Student student)
+        [HttpPost]
+        public async Task<IActionResult> AddStudent([FromBody] Student student)
         {
+            if (student == null)
+            {
+                return BadRequest("Invalid student data.");
+            }
+
             _context.Students.Add(student);
-            _context.SaveChanges();
-            return Ok("Student added successfully");
+            await _context.SaveChangesAsync();
+
+            return Ok(new { message = "Student added successfully" });
         }
     }
 }
