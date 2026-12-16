@@ -5,20 +5,6 @@ import { addstudent } from '../service/allAPI';
 const depts = ['CS', 'IT', 'MECH', 'CIVIL', 'EEE', 'ECE'];
 const courses = ['B.Tech', 'M.Tech', 'MBA', 'MCA', 'BBA', 'BCA'];
 
-const handlesubmit = async(e) => {
-    e.preventDefault()
-    const {Name, Email, Age } = addStudent
-    const result = await addstudent(addStudent)
-
-    if(result.status >= 200 && result.status <= 300) {
-        alert('insert successfully')
-    }
-    else {
-        alert("failed to add")
-    }
-    setAddStudent({Name: "", Email: "", Age: ""})
-}
-
 function Registration() {
     const [addStudent, setAddStudent] = useState({
         Name: '',
@@ -37,17 +23,10 @@ function Registration() {
         };
 
         try {
-            const response = await fetch('http://localhost:7224/api/student', {
-    method: 'POST',
-    headers: {
-        'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(payload),
-});
+            const result = await addstudent(payload);
 
-
-            if (response.ok) {
-                alert('Student registered successfully!');
+            if (result && result.status >= 200 && result.status < 300) {
+                alert('Inserted successfully!');
                 setAddStudent({
                     Name: '',
                     Email: '',
@@ -56,10 +35,11 @@ function Registration() {
                     Course: '',
                 });
             } else {
-                alert('Failed to register student.');
+                alert('Failed to add student.');
             }
         } catch (error) {
             console.error('Error submitting form:', error);
+            alert('Error connecting to server.');
         }
     };
 
