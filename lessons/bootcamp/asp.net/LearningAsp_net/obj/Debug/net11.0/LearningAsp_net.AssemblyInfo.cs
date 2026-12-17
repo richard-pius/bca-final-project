@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LearningAsp_net")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b97a051ab69552745cc91d3f773ab6dec024a1c0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac64a9a85cda3f1a8e635c35f87713d17d848c72")]
 [assembly: System.Reflection.AssemblyProductAttribute("LearningAsp_net")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LearningAsp_net")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

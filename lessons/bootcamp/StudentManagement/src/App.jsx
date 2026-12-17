@@ -8,6 +8,7 @@ import Form from './Form'
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min";
 import Registration from './Registration'
+import StudentList from './StudentList'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="/Products" element={<Products />} />
         <Route path='/form' element={<Form />} />
         <Route path='/registration' element={<Registration />} />
+        <Route path="/students" element={<StudentList />} />
       </Routes>
       <Footer />
    </BrowserRouter>

@@ -6,3 +6,9 @@ export const addstudent = async (Student) => {
         'POST', `${server_URL}/api/student`, Student
     );
 };
+
+export const getStudents = async () => {
+    return await commonAPI(
+        'GET', `${server_URL}/api/student`, ""
+    );
+};
